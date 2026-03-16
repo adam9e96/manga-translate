@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+.pytest_cache/
+backend/data/
+frontend/node_modules/
+frontend/dist/
+.idea/
+*.http
+*.png
+!frontend/public/**
+.claude/
+.claude_cache/
+.claude_sessions/

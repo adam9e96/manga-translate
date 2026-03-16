@@ -1,0 +1,15 @@
+[project]
+name = "backend"
+version = "0.1.0"
+description = "Add your description here"
+requires-python = ">=3.13,<3.14"
+dependencies = [
+    "deep-translator>=1.11.4",
+    "fastapi>=0.135.1",
+    "manga-ocr>=0.1.14",
+    "opencv-python-headless>=4.10.0",
+    "pillow>=11.1.0",
+    "python-multipart>=0.0.20",
+    "scipy>=1.14.0",
+    "uvicorn>=0.41.0",
+]
